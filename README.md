@@ -495,6 +495,7 @@ A clean collection of my **LeetCode problem solutions** in **C++**, documenting 
 | [0074-search-a-2d-matrix](https://github.com/at2911/LeetCode-Submissions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/at2911/LeetCode-Submissions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/at2911/LeetCode-Submissions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0278-first-bad-version](https://github.com/at2911/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/at2911/LeetCode-Submissions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/at2911/LeetCode-Submissions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0367-valid-perfect-square](https://github.com/at2911/LeetCode-Submissions/tree/main/0367-valid-perfect-square/) | Easy |
@@ -716,4 +717,8 @@ A clean collection of my **LeetCode problem solutions** in **C++**, documenting 
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/at2911/LeetCode-Submissions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/at2911/LeetCode-Submissions/tree/main/0202-happy-number/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/at2911/LeetCode-Submissions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
